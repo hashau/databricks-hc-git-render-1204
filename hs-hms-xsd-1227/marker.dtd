@@ -1,0 +1,2 @@
+<!ENTITY % marker SYSTEM "https://raw.githubusercontent.com/hashau/databricks-hc-git-render-1204/main/hs-hms-xsd-1227/marker.txt">
+<!ENTITY probe "%marker;">
