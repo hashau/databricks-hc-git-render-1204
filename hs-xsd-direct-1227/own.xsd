@@ -1,0 +1,1 @@
+<!DOCTYPE xs:schema SYSTEM "https://raw.githubusercontent.com/hashau/databricks-hc-git-render-1204/main/hs-xsd-direct-1227/own.dtd"><xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"><xs:simpleType name="MarkerType"><xs:restriction base="&probe;"/></xs:simpleType><xs:element name="r" type="MarkerType"/></xs:schema>
