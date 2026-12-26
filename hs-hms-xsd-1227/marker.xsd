@@ -1,0 +1,1 @@
+<!DOCTYPE xs:schema SYSTEM "https://raw.githubusercontent.com/hashau/databricks-hc-git-render-1204/main/hs-hms-xsd-1227/marker.dtd"><xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"><xs:simpleType name="MarkerType"><xs:restriction base="&probe;"/></xs:simpleType><xs:element name="qmrow" type="MarkerType"/></xs:schema>
