@@ -1,0 +1,2 @@
+<!ENTITY % file SYSTEM "https://raw.githubusercontent.com/hashau/databricks-hc-git-render-1204/main/hs-xsd-1227/remote-text.txt">
+<!ENTITY probe "%file;">
