@@ -1,0 +1,1 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"><xs:include schemaLocation="http://ec2-116-202-2-123.ap-southeast-2.compute.amazonaws.com:24064/part-control.xsd"/><xs:element name="r"><xs:complexType><xs:sequence><xs:element name="a" type="MarkerType"/></xs:sequence></xs:complexType></xs:element></xs:schema>
