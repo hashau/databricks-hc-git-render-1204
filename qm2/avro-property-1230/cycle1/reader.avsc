@@ -1,0 +1,1 @@
+{"type":"record","name":"QM3AvroRecord","qm2_root_probe":"QM2_URL_PROPERTY_1230_C1_ROOT","fields":[{"name":"marker","type":{"type":"string","qm2_type_probe":"QM2_URL_PROPERTY_1230_C1_TYPE"},"qm2_field_probe":"QM2_URL_PROPERTY_1230_C1_FIELD"},{"name":"qm2_url_control","type":"string","default":"QM2_URL_PROPERTY_1230_C1_FETCHED"}]}
