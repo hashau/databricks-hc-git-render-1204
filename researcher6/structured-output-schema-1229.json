@@ -1,0 +1,1 @@
+{"type":"object","properties":{"marker":{"type":"string","enum":["R6_REMOTE_SCHEMA_c866911e06d94ac8"]}},"required":["marker"],"additionalProperties":false}
