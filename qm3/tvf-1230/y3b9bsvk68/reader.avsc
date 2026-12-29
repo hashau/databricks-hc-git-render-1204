@@ -1,0 +1,1 @@
+{"type":"record","name":"QM3AvroRecord","fields":[{"name":"marker","type":"string"},{"name":"qm3_url_schema_marker","type":"string","default":"QM3_REMOTE_SCHEMA_y3b9bsvk68"}]}
